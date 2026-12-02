@@ -2,30 +2,30 @@ about:
   description: "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. "
   license: Apache-2.0
   homepage: https://playwright.dev
-  head: f0d64ab
+  head: 1ccfd51
   archived: false
-  latestVersion: "v1.65.1"
-  latestRelease: "v1.65.1"
+  latestVersion: "v1.65.2"
+  latestRelease: "v1.65.2"
   latestPrerelease: ""
-  collectedAt: 2026-12-01T15:12:08Z
+  collectedAt: 2026-12-02T20:54:06Z
 timeline:
   created: 2019-11-15
-  lastCommit: 2026-11-30
-  lastVersion: 2026-11-13
-  lastRelease: 2026-11-13
+  lastCommit: 2026-12-02
+  lastVersion: 2026-12-01
+  lastRelease: 2026-12-01
   lastPrerelease: 
 popularity:
-  star: 101496
-  watcher: 643
-  fork: 7031
-  release: 170
+  star: 101617
+  watcher: 642
+  fork: 7046
+  release: 171
   contributor: 806
-  pullRequest: 22130
-  issue: 18663
+  pullRequest: 22145
+  issue: 18670
 language:
-  TypeScript: 12952443
+  TypeScript: 12968678
   HTML: 506112
-  CSS: 313138
+  CSS: 313924
   C++: 98574
   JavaScript: 68596
   Objective-C: 66998
@@ -38,92 +38,92 @@ language:
   C#: 1110
   Makefile: 377
   Batchfile: 169
-totalBytes: 14103027
+totalBytes: 14120048
 recent:
   last30d:
-    since: 2026-11-01
-    release: 2
-    mergedPR: 234
-    openPR: 38
-    closedIssue: 214
-    openIssue: 37
-    commit: 182
+    since: 2026-11-02
+    release: 3
+    mergedPR: 241
+    openPR: 30
+    closedIssue: 215
+    openIssue: 32
+    commit: 202
   last60d:
-    since: 2026-10-02
-    release: 4
-    mergedPR: 541
-    openPR: 38
-    closedIssue: 516
-    openIssue: 38
-    commit: 476
-  last90d:
-    since: 2026-09-02
+    since: 2026-10-03
     release: 5
-    mergedPR: 780
-    openPR: 38
-    closedIssue: 727
-    openIssue: 42
-    commit: 720
+    mergedPR: 559
+    openPR: 31
+    closedIssue: 516
+    openIssue: 34
+    commit: 496
+  last90d:
+    since: 2026-09-03
+    release: 6
+    mergedPR: 790
+    openPR: 31
+    closedIssue: 723
+    openIssue: 37
+    commit: 740
   last180d:
-    since: 2026-06-04
-    release: 9
-    mergedPR: 1447
-    openPR: 38
-    closedIssue: 1128
-    openIssue: 42
-    commit: 1415
+    since: 2026-06-05
+    release: 10
+    mergedPR: 1454
+    openPR: 31
+    closedIssue: 1129
+    openIssue: 37
+    commit: 1435
   last360d:
-    since: 2025-12-06
-    release: 15
-    mergedPR: 2884
-    openPR: 38
-    closedIssue: 1834
-    openIssue: 43
-    commit: 2837
+    since: 2025-12-07
+    release: 16
+    mergedPR: 2900
+    openPR: 31
+    closedIssue: 1843
+    openIssue: 38
+    commit: 2857
   last720d:
-    since: 2024-12-11
-    release: 31
-    mergedPR: 4929
-    openPR: 38
-    closedIssue: 3750
-    openIssue: 45
-    commit: 4871
+    since: 2024-12-12
+    release: 32
+    mergedPR: 4932
+    openPR: 31
+    closedIssue: 3753
+    openIssue: 40
+    commit: 4882
 total:
-  release: 170
-  mergedPR: 18593
-  openPR: 38
-  closedIssue: 18617
-  openIssue: 46
-  commit: 18600
+  release: 171
+  mergedPR: 18612
+  openPR: 31
+  closedIssue: 18629
+  openIssue: 41
+  commit: 18619
 ---
 path: /home/runner/.x-repo/github.com/microsoft/playwright
-collectedAt: 2026-12-01T15:12:42Z
+collectedAt: 2026-12-02T20:54:33Z
 loc:
   TypeScript:
-    code: 316305
-    comments: 121569
-    blanks: 39171
+    code: 316550
+    comments: 121620
+    blanks: 39204
     files: 1307
   JavaScript:
-    code: 116752
-    comments: 30223
-    blanks: 21896
-    files: 195
+    code: 116793
+    comments: 30248
+    blanks: 21902
+    files: 196
   Json:
-    code: 16776
+    code: 16706
     comments: 0
     blanks: 0
     files: 72
   Tsx:
-    code: 11563
-    comments: 1834
-    blanks: 1257
-    files: 109
+    code: 11589
+    comments: 1850
+    blanks: 1260
+    files: 110
   Css:
-    code: 10626
-    comments: 1207
-    blanks: 1072
-    files: 93
+    code: 10635
+    comments: 1222
+    blanks: 1073
+    files: 94
   Html:
     code: 6075
     comments: 295
@@ -241,19 +241,19 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 59241
-    blanks: 21917
+    comments: 59258
+    blanks: 21925
     files: 250
   Text:
     code: 0
-    comments: 870
-    blanks: 57
+    comments: 882
+    blanks: 58
     files: 12
 total:
-  code: 512285
-  comments: 218271
-  blanks: 89509
-  files: 2496
+  code: 512536
+  comments: 218407
+  blanks: 89561
+  files: 2499
 ---
 date: "2022-08-15"
 repo:
@@ -646,4 +646,4 @@ checks:
       - 'Warn: no status checks found to merge onto branch ''release-1.19'''
       - 'Warn: number of required reviewers is only 0 on branch ''release-1.19'''
 ---
-{"id":444741313,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDODTssw84agjbB","tag_name":"v1.65.1","target_commitish":"release-1.65","name":"v1.65.1","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-11-13T21:09:46Z","updated_at":"2026-11-13T21:46:58Z","published_at":"2026-11-13T21:46:58Z","assets":[],"body":"### Bug Fixes\r\n\r\n- #43936 [Regression]: decorated class with a static field fails to load in 1.65 (\"_initClass is not a function\") with useDefineForClassFields: false\r\n- #43934 [Bug]: Test locations are one column off under Bun 1.4.4+\r\n\r\n### Browser Versions\r\n\r\n- Chromium 159.0.8154.6\r\n- Mozilla Firefox 159.0\r\n- WebKit 27.2\r\n","reactions":{"total_count":11,"+1":7,"-1":0,"laugh":0,"hooray":4,"confused":0,"heart":0,"rocket":0,"eyes":0}}
+{"id":465156790,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDODTssw84bubq2","tag_name":"v1.65.2","target_commitish":"release-1.65","name":"v1.65.2","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-01T17:49:35Z","updated_at":"2026-12-01T19:43:07Z","published_at":"2026-12-01T19:43:07Z","assets":[],"body":"### Bug Fixes\r\n\r\n- #44468 chore(deps): bump dependencies with advisories\r\n"}
