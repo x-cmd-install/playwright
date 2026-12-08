@@ -43,13 +43,13 @@
   "body": "### Bug Fixes\r\n\r\n- #44468 chore(deps): bump dependencies with advisories\r\n",
   "reactions": {
     "url": "https://api.github.com/repos/microsoft/playwright/releases/465156790/reactions",
-    "total_count": 3,
+    "total_count": 4,
     "+1": 2,
     "-1": 0,
     "laugh": 0,
     "hooray": 1,
     "confused": 0,
-    "heart": 0,
+    "heart": 1,
     "rocket": 0,
     "eyes": 0
   }
