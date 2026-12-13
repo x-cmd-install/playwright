@@ -47,26 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 102,378 · **Forks**: 7,151 · **Open issues**: 18,743 · **Contributors**: 809
+- **Stars**: 102,420 · **Forks**: 7,169 · **Open issues**: 18,752 · **Contributors**: 809
 
 ## Totals (cumulative)
 
-- **Releases**: 172 · **Merged PRs**: 18723 · **Open PRs**: 17 · **Closed issues**: 18712 · **Open issues**: 31 · **Commits**: 18729
+- **Releases**: 172 · **Merged PRs**: 18723 · **Open PRs**: 24 · **Closed issues**: 18712 · **Open issues**: 40 · **Commits**: 18729
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 3 | 247 | 17 | 202 | 25 | 261 |
-| last60d | 2026-10-13 | 5 | 560 | 17 | 485 | 28 | 555 |
-| 90d | 2026-09-13 | 6 | 845 | 17 | 750 | 28 | 811 |
-| last180d | 2026-06-15 | 11 | 1487 | 17 | 1179 | 29 | 1493 |
-| 360d | 2025-12-17 | 17 | 2934 | 17 | 1886 | 29 | 2939 |
-| last720d | 2024-12-22 | 33 | 4984 | 17 | 3766 | 30 | 4917 |
-
-## Distribution status
-
-Reported by **5** distros on [repology.org](https://repology.org/project/playwright). **2** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
+| 30d | 2026-11-13 | 3 | 231 | 24 | 196 | 34 | 204 |
+| last60d | 2026-10-14 | 5 | 540 | 24 | 476 | 37 | 482 |
+| 90d | 2026-09-14 | 6 | 837 | 24 | 748 | 37 | 774 |
+| last180d | 2026-06-16 | 10 | 1477 | 24 | 1174 | 38 | 1436 |
+| 360d | 2025-12-18 | 17 | 2926 | 24 | 1879 | 38 | 2916 |
+| last720d | 2024-12-23 | 33 | 4983 | 24 | 3762 | 39 | 4917 |
 
 ## Improve this data
 
@@ -77,4 +73,4 @@ Install metadata for playwright lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T14:14:54Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T12:36:47Z._
