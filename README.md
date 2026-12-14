@@ -43,26 +43,30 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.66.0` (2026-12-10)
-- **Last commit**: 2026-12-12
+- **Last commit**: 2026-12-14
 
 ## Popularity
 
-- **Stars**: 102,420 · **Forks**: 7,169 · **Open issues**: 18,752 · **Contributors**: 809
+- **Stars**: 102,492 · **Forks**: 7,177 · **Open issues**: 18,757 · **Contributors**: 808
 
 ## Totals (cumulative)
 
-- **Releases**: 172 · **Merged PRs**: 18723 · **Open PRs**: 24 · **Closed issues**: 18712 · **Open issues**: 40 · **Commits**: 18729
+- **Releases**: 172 · **Merged PRs**: 18723 · **Open PRs**: 29 · **Closed issues**: 18713 · **Open issues**: 44 · **Commits**: 18730
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 3 | 231 | 24 | 196 | 34 | 204 |
-| last60d | 2026-10-14 | 5 | 540 | 24 | 476 | 37 | 482 |
-| 90d | 2026-09-14 | 6 | 837 | 24 | 748 | 37 | 774 |
-| last180d | 2026-06-16 | 10 | 1477 | 24 | 1174 | 38 | 1436 |
-| 360d | 2025-12-18 | 17 | 2926 | 24 | 1879 | 38 | 2916 |
-| last720d | 2024-12-23 | 33 | 4983 | 24 | 3762 | 39 | 4917 |
+| 30d | 2026-11-14 | 2 | 231 | 29 | 190 | 38 | 205 |
+| last60d | 2026-10-15 | 4 | 523 | 29 | 465 | 41 | 483 |
+| 90d | 2026-09-15 | 6 | 834 | 29 | 742 | 41 | 775 |
+| last180d | 2026-06-17 | 10 | 1468 | 29 | 1169 | 42 | 1437 |
+| 360d | 2025-12-19 | 17 | 2918 | 29 | 1878 | 42 | 2917 |
+| last720d | 2024-12-24 | 33 | 4983 | 29 | 3762 | 43 | 4918 |
+
+## Distribution status
+
+Reported by **5** distros on [repology.org](https://repology.org/project/playwright). **2** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
 
 ## Improve this data
 
@@ -73,4 +77,4 @@ Install metadata for playwright lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T12:36:47Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T13:18:32Z._
