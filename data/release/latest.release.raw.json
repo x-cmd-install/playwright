@@ -43,8 +43,8 @@
   "body": "### Bug Fixes\r\n\r\n- #44630 [Bug]: WebKit on macOS: navigator.language doesn't match Accept-Language for some locales (ja-JP becomes ja)\r\n- #44707 feat(firefox): roll to r1587\r\n- #44796 feat(firefox): roll to r1588\r\n- #44837 feat(chromium): roll to 161.0.8219.4\r\n- #44844 feat(firefox): roll to r1589\r\n- #44692 feat(webkit): roll to r2410\r\n- #44798 feat(webkit): roll to r2412\r\n- #44832 feat(webkit): roll to r2413\r\n- #44858 chore: roll Docker images to recent Node.js LTS version\r\n- #44635 chore(firefox): remove legacy downloads and utility principal escape hatches\r\n- #44672 chore(firefox): turn off Remote Settings with environment variables\r\n\r\n### Browser Versions\r\n\r\n- Chromium 161.0.8219.4\r\n- Mozilla Firefox 162.0.1\r\n- WebKit 27.2\r\n",
   "reactions": {
     "url": "https://api.github.com/repos/microsoft/playwright/releases/487180598/reactions",
-    "total_count": 9,
-    "+1": 6,
+    "total_count": 11,
+    "+1": 8,
     "-1": 0,
     "laugh": 0,
     "hooray": 3,
