@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 102,865 · **Forks**: 7,231 · **Open issues**: 18,815 · **Contributors**: 809
+- **Stars**: 102,935 · **Forks**: 7,247 · **Open issues**: 18,823 · **Contributors**: 809
 
 ## Totals (cumulative)
 
-- **Releases**: 173 · **Merged PRs**: 18804 · **Open PRs**: 5 · **Closed issues**: 18796 · **Open issues**: 19 · **Commits**: 18811
+- **Releases**: 173 · **Merged PRs**: 18804 · **Open PRs**: 14 · **Closed issues**: 18800 · **Open issues**: 23 · **Commits**: 18811
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 3 | 267 | 5 | 227 | 13 | 299 |
-| last60d | 2026-10-20 | 5 | 560 | 5 | 505 | 16 | 577 |
-| 90d | 2026-09-20 | 7 | 883 | 5 | 782 | 16 | 869 |
-| last180d | 2026-06-22 | 11 | 1520 | 5 | 1234 | 17 | 1531 |
-| 360d | 2025-12-24 | 18 | 2990 | 5 | 1955 | 17 | 3011 |
-| last720d | 2024-12-29 | 34 | 5060 | 5 | 3827 | 18 | 4995 |
+| 30d | 2026-11-20 | 3 | 258 | 14 | 221 | 17 | 240 |
+| last60d | 2026-10-21 | 5 | 555 | 14 | 503 | 20 | 532 |
+| 90d | 2026-09-21 | 7 | 870 | 14 | 778 | 20 | 800 |
+| last180d | 2026-06-23 | 11 | 1510 | 14 | 1231 | 21 | 1482 |
+| 360d | 2025-12-25 | 18 | 2990 | 14 | 1958 | 21 | 3002 |
+| last720d | 2024-12-30 | 34 | 5055 | 14 | 3825 | 22 | 4995 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for playwright lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T04:34:37Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T04:22:00Z._
