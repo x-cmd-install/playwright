@@ -14,11 +14,11 @@ x install playwright
 
 ## Code insight
 
-Total: **493,622** lines of code across **1790** files in the top 5 languages.
+Total: **494,124** lines of code across **1791** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 322,081 | 122,842 | 39,781 | 1313 |
+| TypeScript | 322,582 | 122,887 | 39,825 | 1314 |
 | JavaScript | 116,932 | 30,339 | 21,928 | 201 |
 | Json | 16,659 | 0 | 0 | 72 |
 | Tsx | 11,606 | 1,854 | 1,261 | 110 |
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.66.1` (2026-12-18)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-22
 
 ## Popularity
 
-- **Stars**: 103,010 · **Forks**: 7,255 · **Open issues**: 18,827 · **Contributors**: 810
+- **Stars**: 103,096 · **Forks**: 7,271 · **Open issues**: 18,838 · **Contributors**: 810
 
 ## Totals (cumulative)
 
-- **Releases**: 173 · **Merged PRs**: 18808 · **Open PRs**: 13 · **Closed issues**: 18805 · **Open issues**: 22 · **Commits**: 18815
+- **Releases**: 173 · **Merged PRs**: 18822 · **Open PRs**: 3 · **Closed issues**: 18818 · **Open issues**: 20 · **Commits**: 18829
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 3 | 255 | 13 | 221 | 16 | 244 |
-| last60d | 2026-10-22 | 5 | 552 | 13 | 494 | 19 | 536 |
-| 90d | 2026-09-22 | 7 | 862 | 13 | 773 | 19 | 804 |
-| last180d | 2026-06-24 | 10 | 1508 | 13 | 1227 | 20 | 1486 |
-| 360d | 2025-12-26 | 18 | 2994 | 13 | 1963 | 20 | 3006 |
-| last720d | 2024-12-31 | 34 | 5055 | 13 | 3828 | 21 | 4995 |
+| 30d | 2026-11-22 | 3 | 267 | 3 | 226 | 14 | 260 |
+| last60d | 2026-10-23 | 5 | 556 | 3 | 499 | 17 | 552 |
+| 90d | 2026-09-23 | 7 | 864 | 3 | 779 | 17 | 820 |
+| last180d | 2026-06-25 | 10 | 1507 | 3 | 1234 | 18 | 1502 |
+| 360d | 2025-12-27 | 18 | 3008 | 3 | 1975 | 18 | 3022 |
+| last720d | 2025-01-01 | 34 | 5067 | 3 | 3838 | 19 | 5007 |
 
 ## Distribution status
 
@@ -77,4 +77,4 @@ Install metadata for playwright lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T04:49:20Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:04:17Z._
