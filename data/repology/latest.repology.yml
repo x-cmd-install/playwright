@@ -61,3 +61,16 @@
     - gouranga.das.khulna@gmail.com
   categories:
     - Development
+- repo: vaur
+  srcname: playwright
+  binname: playwright
+  visiblename: playwright
+  version: 1.66.1
+  origversion: 1.66.1-1
+  status: newest
+  summary: Node.js library to automate Chromium, Firefox and WebKit with a single API
+  maintainers:
+    - bkb@aur
+    - ismet@aur
+  licenses:
+    - Apache-2.0
