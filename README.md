@@ -14,11 +14,11 @@ x install playwright
 
 ## Code insight
 
-Total: **496,875** lines of code across **1792** files in the top 5 languages.
+Total: **496,921** lines of code across **1792** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 325,428 | 123,149 | 40,158 | 1315 |
+| TypeScript | 325,474 | 123,151 | 40,160 | 1315 |
 | JavaScript | 116,951 | 30,340 | 21,929 | 201 |
 | Json | 16,663 | 0 | 0 | 72 |
 | Tsx | 11,606 | 1,854 | 1,261 | 110 |
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 103,971 · **Forks**: 7,398 · **Open issues**: 18,942 · **Contributors**: 828
+- **Stars**: 104,074 · **Forks**: 7,418 · **Open issues**: 18,954 · **Contributors**: 830
 
 ## Totals (cumulative)
 
-- **Releases**: 173 · **Merged PRs**: 18908 · **Open PRs**: 9 · **Closed issues**: 18914 · **Open issues**: 28 · **Commits**: 18915
+- **Releases**: 173 · **Merged PRs**: 18910 · **Open PRs**: 13 · **Closed issues**: 18921 · **Open issues**: 33 · **Commits**: 18917
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 3 | 283 | 9 | 261 | 20 | 293 |
-| last60d | 2026-11-01 | 5 | 550 | 9 | 511 | 24 | 562 |
-| 90d | 2026-10-02 | 7 | 857 | 9 | 810 | 25 | 863 |
-| last180d | 2026-07-04 | 10 | 1519 | 9 | 1301 | 26 | 1528 |
-| 360d | 2026-01-05 | 18 | 3083 | 9 | 2052 | 26 | 3106 |
-| last720d | 2025-01-10 | 34 | 5111 | 9 | 3877 | 27 | 5059 |
+| 30d | 2026-12-02 | 2 | 278 | 13 | 263 | 25 | 295 |
+| last60d | 2026-11-02 | 5 | 539 | 13 | 507 | 29 | 564 |
+| 90d | 2026-10-03 | 7 | 858 | 13 | 808 | 30 | 865 |
+| last180d | 2026-07-05 | 10 | 1519 | 13 | 1304 | 31 | 1530 |
+| 360d | 2026-01-06 | 18 | 3079 | 13 | 2057 | 31 | 3108 |
+| last720d | 2025-01-11 | 34 | 5110 | 13 | 3881 | 32 | 5048 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for playwright lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T05:41:41Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:00:17Z._
