@@ -2,28 +2,28 @@ about:
   description: "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. "
   license: Apache-2.0
   homepage: https://playwright.dev
-  head: caf60ae
+  head: c2957ff
   archived: false
   latestVersion: "v1.66.1"
   latestRelease: "v1.66.1"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T05:59:32Z
+  collectedAt: 2027-01-02T05:29:55Z
 timeline:
   created: 2019-11-15
-  lastCommit: 2026-12-31
+  lastCommit: 2027-01-02
   lastVersion: 2026-12-18
   lastRelease: 2026-12-18
   lastPrerelease: 
 popularity:
-  star: 104074
+  star: 104172
   watcher: 689
-  fork: 7418
+  fork: 7433
   release: 173
-  contributor: 830
-  pullRequest: 22592
-  issue: 18954
+  contributor: 833
+  pullRequest: 22626
+  issue: 18965
 language:
-  TypeScript: 13433574
+  TypeScript: 13451594
   HTML: 519521
   CSS: 313924
   JavaScript: 136250
@@ -35,71 +35,71 @@ language:
   C: 2955
   C#: 1110
   Batchfile: 169
-totalBytes: 14521156
+totalBytes: 14539176
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 2
-    mergedPR: 278
-    openPR: 13
-    closedIssue: 263
-    openIssue: 25
-    commit: 295
+    mergedPR: 275
+    openPR: 15
+    closedIssue: 267
+    openIssue: 17
+    commit: 311
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 5
     mergedPR: 539
-    openPR: 13
-    closedIssue: 507
-    openIssue: 29
-    commit: 564
+    openPR: 15
+    closedIssue: 518
+    openIssue: 23
+    commit: 580
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 7
-    mergedPR: 858
-    openPR: 13
-    closedIssue: 808
-    openIssue: 30
-    commit: 865
+    mergedPR: 872
+    openPR: 15
+    closedIssue: 815
+    openIssue: 24
+    commit: 881
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 10
-    mergedPR: 1519
-    openPR: 13
-    closedIssue: 1304
-    openIssue: 31
-    commit: 1530
+    mergedPR: 1520
+    openPR: 15
+    closedIssue: 1317
+    openIssue: 25
+    commit: 1546
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 18
-    mergedPR: 3079
-    openPR: 13
-    closedIssue: 2057
-    openIssue: 31
-    commit: 3108
+    mergedPR: 3089
+    openPR: 15
+    closedIssue: 2069
+    openIssue: 25
+    commit: 3124
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 34
-    mergedPR: 5110
-    openPR: 13
-    closedIssue: 3881
-    openIssue: 32
-    commit: 5048
+    mergedPR: 5124
+    openPR: 15
+    closedIssue: 3898
+    openIssue: 26
+    commit: 5063
 total:
   release: 173
-  mergedPR: 18910
-  openPR: 13
-  closedIssue: 18921
-  openIssue: 33
-  commit: 18917
+  mergedPR: 18926
+  openPR: 15
+  closedIssue: 18938
+  openIssue: 27
+  commit: 18933
 ---
 path: /home/runner/.x-repo/github.com/microsoft/playwright
-collectedAt: 2027-01-01T05:59:57Z
+collectedAt: 2027-01-02T05:30:20Z
 loc:
   TypeScript:
-    code: 325474
+    code: 325871
     comments: 123151
-    blanks: 40160
+    blanks: 40193
     files: 1315
   JavaScript:
     code: 116951
@@ -218,7 +218,7 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 61338
+    comments: 61342
     blanks: 22740
     files: 259
   Text:
@@ -227,9 +227,9 @@ loc:
     blanks: 58
     files: 12
 total:
-  code: 519370
-  comments: 221568
-  blanks: 90810
+  code: 519767
+  comments: 221572
+  blanks: 90843
   files: 2494
 ---
 date: "2022-08-15"
